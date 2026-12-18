@@ -1,0 +1,9 @@
+# Direct dependencies used for the verified offline notebook run.
+astropy==8.0.1
+ipykernel==7.4.0
+jupyterlab==4.5.9
+matplotlib==3.11.0
+nbconvert==7.18.0
+numpy==2.4.6
+pandas==3.0.3
+scipy==1.18.0

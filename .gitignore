@@ -221,3 +221,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Generated notebook results
+/results/
+
+# macOS metadata
+.DS_Store
+._*
+__MACOSX/
